@@ -1,0 +1,13 @@
+{
+  "name": "arc-ribbon-lab",
+  "version": "7.5.1",
+  "description": "Arc ribbon layout",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {"test": "node --test"},
+  "dependencies": {
+    "@turf/circle": "7.5.1",
+    "@turf/destination": "7.5.1",
+    "@turf/helpers": "7.5.1"
+  }
+}
